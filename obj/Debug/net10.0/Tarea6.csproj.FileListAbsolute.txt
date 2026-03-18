@@ -1,0 +1,14 @@
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\bin\Debug\net10.0\Tarea6.exe
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\bin\Debug\net10.0\Tarea6.deps.json
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\bin\Debug\net10.0\Tarea6.runtimeconfig.json
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\bin\Debug\net10.0\Tarea6.dll
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\bin\Debug\net10.0\Tarea6.pdb
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.AssemblyInfoInputs.cache
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.AssemblyInfo.cs
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.csproj.CoreCompileInputs.cache
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.dll
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\refint\Tarea6.dll
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.pdb
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\Tarea6.genruntimeconfig.cache
+C:\Users\ferre\Desktop\C#\Tarea6\Tarea6\obj\Debug\net10.0\ref\Tarea6.dll
